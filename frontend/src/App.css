@@ -1,0 +1,114 @@
+/* Login Screen */
+.login-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.github-btn {
+  background: #24292f;
+  color: white;
+  padding: 12px 30px;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+/* App Layout */
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  height: 70px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #334155;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  background: #334155;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.toolbar button {
+  background: transparent;
+  color: #94a3b8;
+  padding: 8px 16px;
+}
+
+.toolbar button.active {
+  background: #0ea5e9;
+  color: white;
+}
+
+.divider {
+  width: 1px;
+  background: #475569;
+  margin: 0 4px;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.user-sidebar {
+  width: 240px;
+  background: #0f172a;
+  border-right: 1px solid #334155;
+  padding: 20px;
+}
+
+.user-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: #1e293b;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.user-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.canvas-section {
+  flex: 1;
+  background: #f8fafc; /* White canvas background */
+  overflow: hidden;
+}
+
+.save-btn {
+  background: #0ea5e9 !important;
+  color: white !important;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+  padding: 8px 15px;
+}

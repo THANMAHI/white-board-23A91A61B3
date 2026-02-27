@@ -1,0 +1,25 @@
+# Secrets and Credentials
+.env
+.env.local
+.env.*.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build Outputs
+frontend/build/
+frontend/dist/
+backend/dist/
+
+# IDE / System Files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Docker
+.docker/
