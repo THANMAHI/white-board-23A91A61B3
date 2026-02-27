@@ -71,3 +71,6 @@ docker-compose up --build
 - **Frontend**: http://localhost:3000
 - **Backend Health Check**: http://localhost:3001/health
 
+## Video
+
+[Here is the project documentation](https://drive.google.com/file/d/1OxqYb8xgNgRYlsbJGQJU7UaSmH5P6-j8/view?usp=sharing)
